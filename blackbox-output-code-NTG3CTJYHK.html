@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Danial Alfa Rizqy</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        h1 {
+            font-size: 2.5em;
+            margin: 0;
+            color: #000;
+        }
+        nav {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #666;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #000;
+        }
+        section {
+            margin-bottom: 60px;
+        }
+        h2 {
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            color: #000;
+        }
+        p {
+            margin-bottom: 15px;
+        }
+        .note {
+            border-left: 3px solid #ccc;
+            padding-left: 15px;
+            margin-bottom: 30px;
+        }
+        .note h3 {
+            margin-top: 0;
+            font-size: 1.2em;
+            color: #555;
+        }
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            font-size: 0.9em;
+            color: #666;
+        }
+        /* Dark mode toggle (opsional) */
+        .dark-mode {
+            background-color: #222;
+            color: #ddd;
+        }
+        .dark-mode h1, .dark-mode h2, .dark-mode h3 {
+            color: #fff;
+        }
+        .dark-mode nav a {
+            color: #ccc;
+        }
+        .dark-mode nav a:hover {
+            color: #fff;
+        }
+        button {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: none;
+            border: 1px solid #666;
+            padding: 5px 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <button onclick="toggleDarkMode()">Dark Mode</button>
+    <header>
+        <h1>Muhammad Danial Alfa Rizqy</h1>
+    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#notes">Notes</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="home">
+        <h2>Home</h2>
+        <p>Hari ini, aku duduk di ruangan ini, memikirkan bagaimana hidup ini terasa seperti aliran sungai yang tenang. Muhammad Danial Alfa Rizqy, nama yang diberikan orangtuaku, tapi seringkali aku merasa itu hanya label. Aku suka membaca buku tua, mendengarkan hujan, dan mencatat apa yang terlintas di pikiran. Bukan untuk dibagikan, tapi untuk mengingat bahwa aku ada, dengan segala kerumitannya. Hidup ini bukan tentang pencapaian besar, melainkan tentang momen-momen kecil yang membuat kita berhenti dan bertanya-tanya.</p>
+    </section>
+
+    <section id="about">
+        <h2>About</h2>
+        <p>Dalam perjalanan hidup ini, aku sering merenung tentang nilai-nilai yang membentuk cara aku melihat dunia. Idealisme datang dari keyakinan bahwa ada makna di balik setiap tindakan, bukan sebagai cita-cita tinggi, tapi sebagai panduan sederhana untuk hidup yang lebih bermakna. Ideologisme, bagi aku, adalah cara berpikir yang sistematis, di mana prinsip-prinsip seperti kejujuran dan empati menjadi fondasi, tanpa harus terjebak dalam dogma yang kaku.</p>
+        <p>Stoicisme membantu aku belajar menerima apa yang tidak bisa diubah, mengendalikan emosi di tengah tekanan, dan menemukan ketenangan dalam ketidakpastian. Ini bukan tentang menjadi tak berperasaan, melainkan tentang membangun ketahanan batin yang membuat hidup terasa lebih stabil.</p>
+        <p>Ketertarikan pada psikologi dimulai dari rasa ingin tahu tentang bagaimana pikiran manusia bekerja. Awalnya, itu hanya bacaan santai tentang perilaku manusia, tapi seiring waktu, itu menjadi bagian dari refleksi pribadi—bagaimana trauma kecil membentuk kita, atau bagaimana empati bisa menjadi alat untuk memahami orang lain. Ini bukan bidang yang aku geluti secara profesional, tapi lebih sebagai alat untuk memahami diri sendiri dan dunia di sekitar.</p>
+    </section>
+
+    <section id="notes">
+        <h2>Notes</h2>
+        <div class="note">
+            <h3>Tentang Diam</h3>
+            <p>Diam bukan selalu kosong. Kadang, itu ruang untuk mendengarkan suara batin yang sering terabaikan. Di tengah keramaian, diam mengajari kita bahwa tidak semua pertanyaan perlu dijawab segera.</p>
+        </div>
+        <div class="note">
+            <h3>Catatan Singkat</h3>
+            <p>Pagi ini, aku melihat burung terbang rendah. Itu mengingatkan bahwa kebebasan bukan tentang terbang tinggi, tapi tentang tahu kapan harus turun dan beristirahat.</p>
+        </div>
+        <div class="note">
+            <h3>Hal yang Terpikir</h3>
+            <p>Mengapa kita sering takut pada perubahan? Mungkin karena itu memaksa kita keluar dari zona nyaman, tapi juga membuka pintu untuk sesuatu yang baru. Refleksi ini datang setelah hari yang penuh rutinitas.</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>083847298330</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Muhammad Danial Alfa Rizqy. Ruang pribadi untuk berpikir.</p>
+    </footer>
+
+    <script>
+        function toggleDarkMode() {
+            document.body.classList.toggle('dark-mode');
+        }
+    </script>
+</body>
+</html>
